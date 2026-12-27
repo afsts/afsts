@@ -6,7 +6,7 @@
 
 ###
 
-👨🏻‍💻 AI Developer at Markdata.
+👨🏻‍💻 AI Developer at Markdata. \
 👨🏻‍🎓 Master student in Artificial Inteligence, at ISCTE-IUL. \
 📊 BSc in Data Science. \
 📄 Published Paper: [Augmented Urban Analysis (DOI)](https://doi.org/10.5281/zenodo.17333919)    
