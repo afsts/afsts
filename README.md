@@ -6,12 +6,13 @@
 
 ###
 
+👨🏻‍💻 AI Developer at Markdata.
 👨🏻‍🎓 Master student in Artificial Inteligence, at ISCTE-IUL. \
 📊 BSc in Data Science. \
 📄 Published Paper: [Augmented Urban Analysis (DOI)](https://doi.org/10.5281/zenodo.17333919)    
 🤖 Enthusiastic about the new topics of Artificial Intelligence, Machine Learning and Deep Learning.\
 💻 Constantly seeking out new technologies and learning about them.\
-🤝 I am open to collaborating with others on various projects, particularly those related to data science or areas that I have yet to explore.
+🤝 I am open to collaborating with others on various projects, particularly those related to data science, AI or areas that I have yet to explore.
 
 ###
 
